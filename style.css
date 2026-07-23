@@ -693,8 +693,58 @@ nav ul li a.active {
     font-weight: bold;
     transition: 0.3s;
 }
-
 .tech-stack span:hover {
     transform: scale(1.08);
     box-shadow: 0 0 15px #ffd54f;
 }
+/* Mobile Responsive */
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .hero p {
+        font-size: 1rem;
+        text-align: center;
+    }
+
+    .about-content,
+    .skills-container,
+    .projects-container,
+    .education-container,
+    .profile-links {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .project-card,
+    .certificate-box,
+    .education-card,
+    .skill-card {
+        width: 95%;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+
+
+
+
