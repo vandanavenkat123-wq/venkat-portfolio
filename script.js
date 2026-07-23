@@ -151,17 +151,21 @@ const sections = document.querySelectorAll("section[id]");
 const navLinks = document.querySelectorAll("nav ul li a");
 
 window.addEventListener("scroll", () => {
-    let current = "";
 
-    sections.forEach((section) => {
-        const sectionTop = section.offsetTop - 100;
-        const sectionHeight = section.offsetHeight;
+    const scrollTop = document.documentElement.scrollTop;
 
-        if (pageYOffset >= sectionTop && pageYOffset < sectionTop + sectionHeight) {
-            current = section.getAttribute("id");
-        }
-    });
+    const scrollHeight =
+        document.documentElement.scrollHeight -
+        document.documentElement.clientHeight;
 
+    const progress = (scrollTop / scrollHeight) * 100;
+
+    document.getElementById("progress-bar").style.width = progress + "%";
+
+    const topBtn = document.getElementById("topBtn");
+
+    topBtn.innerHTML = "↑ " + Math.round(progress) + "%";
+});
     navLinks.forEach((link) => {
         link.classList.remove("active");
 
