@@ -172,7 +172,6 @@ window.addEventListener("scroll", () => {
         if (link.getAttribute("href") === "#" + current) {
             link.classList.add("active");
         }
-    });
 });
 const themeToggle = document.getElementById("theme-toggle");
 
